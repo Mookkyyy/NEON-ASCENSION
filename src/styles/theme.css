@@ -1,0 +1,37 @@
+/* Thème : toutes les couleurs, polices et tailles du jeu sont ici. */
+:root {
+  --bg: #05050c;
+  --bg-2: #0a0a18;
+  --panel: rgba(12, 14, 32, 0.72);
+  --panel-solid: #0c0e20;
+  --panel-hover: rgba(24, 28, 60, 0.8);
+  --line: rgba(0, 240, 255, 0.28);
+  --line-strong: rgba(0, 240, 255, 0.7);
+
+  --cyan: #00f0ff;
+  --magenta: #ff2bd6;
+  --violet: #8a5cff;
+  --yellow: #ffe14d;
+  --green: #3dff9a;
+  --red: #ff4d6d;
+  --text: #d8f6ff;
+  --text-dim: #7d93b2;
+  --text-faint: #4a5a78;
+
+  --glow-cyan: 0 0 6px rgba(0, 240, 255, 0.55), 0 0 18px rgba(0, 240, 255, 0.25);
+  --glow-magenta: 0 0 6px rgba(255, 43, 214, 0.6), 0 0 18px rgba(255, 43, 214, 0.25);
+  --glow-yellow: 0 0 6px rgba(255, 225, 77, 0.6), 0 0 16px rgba(255, 225, 77, 0.25);
+  --text-glow-cyan: 0 0 8px rgba(0, 240, 255, 0.7);
+  --text-glow-magenta: 0 0 8px rgba(255, 43, 214, 0.75);
+
+  --font-title: 'Orbitron', 'Rajdhani', sans-serif;
+  --font-ui: 'Rajdhani', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --cut: 12px;
+  --radius: 2px;
+  --gap: 14px;
+
+  /* Durée d'une pulsation du noyau : pilotée par le code selon la production. */
+  --pulse: 2.4s;
+}
